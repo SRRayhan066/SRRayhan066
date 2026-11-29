@@ -36,9 +36,9 @@ const SRRayhan = {
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                797 commits         █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
-🌆 Daytime                1118 commits        ██████░░░░░░░░░░░░░░░░░░░   26.00 % 
-🌃 Evening                2049 commits        ████████████░░░░░░░░░░░░░   47.65 % 
+🌞 Morning                797 commits         █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+🌆 Daytime                1121 commits        ███████░░░░░░░░░░░░░░░░░░   26.05 % 
+🌃 Evening                2049 commits        ████████████░░░░░░░░░░░░░   47.62 % 
 🌙 Night                  336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
 ```
 
@@ -49,43 +49,43 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Markdown                 1 hr 22 mins        ██████████░░░░░░░░░░░░░░░   39.15 % 
-Python                   57 mins             ███████░░░░░░░░░░░░░░░░░░   27.01 % 
-JSON                     49 mins             ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
-Bash                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
-TypeScript               6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+Markdown                 3 hrs 8 mins        ████████████░░░░░░░░░░░░░   48.79 % 
+Python                   1 hr 45 mins        ███████░░░░░░░░░░░░░░░░░░   27.28 % 
+JSON                     49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
+Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
 
 🔥 Editors: 
-VS Code                  1 hr 50 mins        █████████████░░░░░░░░░░░░   52.32 % 
-Claude Code              1 hr 40 mins        ████████████░░░░░░░░░░░░░   47.68 % 
+Claude Code              3 hrs 42 mins       ██████████████░░░░░░░░░░░   57.56 % 
+VS Code                  2 hrs 43 mins       ███████████░░░░░░░░░░░░░░   42.44 % 
 
 🐱‍💻 Projects: 
-Altri-assessment         3 hrs 31 mins       █████████████████████████   100.00 % 
+Altri-assessment         6 hrs 26 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    3 hrs 31 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 53 mins (82.22%)
+⏱ AI Coding Time: 5 hrs 18 mins (82.52%)
 
-✍️ 1,021 lines written by AI, 28 lines written by hand (97.33% AI-written)
+✍️ 1,455 lines written by AI, 30 lines written by hand (97.98% AI-written)
 
-🔤 558,375 Input Tokens, 170,053 Output Tokens
+🔤 1,203,386 Input Tokens, 267,938 Output Tokens
 
-💵 $11.65 Estimated AI Cost This Week
+💵 $19.62 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 51 AI Prompts
+🧠 6 AI Sessions, 101 AI Prompts
 
-Opus                     1,043 lines         █████████████████████████   100.00 % 
+Opus                     1,523 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.33% of written lines came from AI
-📚 Verbose Prompter — average 2,336 characters per prompt
-🔁 Iterative Prompter — average 26 prompts per session
-🚀 High AI Trust — 6.71% of changed lines were hand-edited
+🤖 AI-Driven — 97.98% of written lines came from AI
+📄 Detailed Prompter — average 1,236 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
+🚀 High AI Trust — 6.85% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
