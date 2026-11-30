@@ -27,9 +27,9 @@ const SRRayhan = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-154%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2034%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-64%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2024%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.98%20million%20lines%20of%20code-blue?style=flat)
 
@@ -49,43 +49,43 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Markdown                 3 hrs 8 mins        ████████████░░░░░░░░░░░░░   48.79 % 
-Python                   1 hr 45 mins        ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-JSON                     49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Markdown                 2 hrs 18 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
+Python                   1 hr 18 mins        ██████░░░░░░░░░░░░░░░░░░░   25.35 % 
+JSON                     49 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 42 mins       ██████████████░░░░░░░░░░░   57.56 % 
-VS Code                  2 hrs 43 mins       ███████████░░░░░░░░░░░░░░   42.44 % 
+VS Code                  2 hrs 43 mins       █████████████░░░░░░░░░░░░   52.97 % 
+Claude Code              2 hrs 25 mins       ████████████░░░░░░░░░░░░░   47.03 % 
 
 🐱‍💻 Projects: 
-Altri-assessment         6 hrs 26 mins       █████████████████████████   100.00 % 
+Altri-assessment         5 hrs 9 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 26 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 18 mins (82.52%)
+⏱ AI Coding Time: 4 hrs 2 mins (78.19%)
 
-✍️ 1,455 lines written by AI, 30 lines written by hand (97.98% AI-written)
+✍️ 1,084 lines written by AI, 30 lines written by hand (97.31% AI-written)
 
-🔤 1,203,386 Input Tokens, 267,938 Output Tokens
+🔤 840,289 Input Tokens, 204,880 Output Tokens
 
-💵 $19.62 Estimated AI Cost This Week
+💵 $14.53 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 101 AI Prompts
+🧠 5 AI Sessions, 77 AI Prompts
 
-Opus                     1,523 lines         █████████████████████████   100.00 % 
+Opus                     1,117 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.98% of written lines came from AI
-📄 Detailed Prompter — average 1,236 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
-🚀 High AI Trust — 6.85% of changed lines were hand-edited
+🤖 AI-Driven — 97.31% of written lines came from AI
+📚 Verbose Prompter — average 1,590 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 9.11% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
