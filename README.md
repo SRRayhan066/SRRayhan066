@@ -49,43 +49,43 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Markdown                 2 hrs 18 mins       ███████████░░░░░░░░░░░░░░   44.79 % 
-Python                   1 hr 18 mins        ██████░░░░░░░░░░░░░░░░░░░   25.35 % 
-JSON                     49 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
-TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+Markdown                 1 hr 46 mins        ██████████░░░░░░░░░░░░░░░   38.51 % 
+Python                   1 hr 18 mins        ███████░░░░░░░░░░░░░░░░░░   28.25 % 
+JSON                     49 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
+Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 43 mins       █████████████░░░░░░░░░░░░   52.97 % 
-Claude Code              2 hrs 25 mins       ████████████░░░░░░░░░░░░░   47.03 % 
+VS Code                  2 hrs 31 mins       ██████████████░░░░░░░░░░░   54.43 % 
+Claude Code              2 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.57 % 
 
 🐱‍💻 Projects: 
-Altri-assessment         5 hrs 9 mins        █████████████████████████   100.00 % 
+Altri-assessment         4 hrs 37 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    5 hrs 9 mins        █████████████████████████   100.00 % 
+Linux                    4 hrs 37 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 2 mins (78.19%)
+⏱ AI Coding Time: 3 hrs 43 mins (80.3%)
 
-✍️ 1,084 lines written by AI, 30 lines written by hand (97.31% AI-written)
+✍️ 1,084 lines written by AI, 29 lines written by hand (97.39% AI-written)
 
-🔤 840,289 Input Tokens, 204,880 Output Tokens
+🔤 767,358 Input Tokens, 191,674 Output Tokens
 
-💵 $14.53 Estimated AI Cost This Week
+💵 $13.88 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 77 AI Prompts
+🧠 4 AI Sessions, 74 AI Prompts
 
 Opus                     1,117 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.31% of written lines came from AI
-📚 Verbose Prompter — average 1,590 characters per prompt
-🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 9.11% of changed lines were hand-edited
+🤖 AI-Driven — 97.39% of written lines came from AI
+📝 Concise Prompter — average 109 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
+🚀 High AI Trust — 9.04% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
