@@ -27,9 +27,9 @@ const SRRayhan = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-158%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-161%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-67%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-68%20hrs%2043%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.98%20million%20lines%20of%20code-blue?style=flat)
 
@@ -38,7 +38,7 @@ const SRRayhan = {
 ```text
 🌞 Morning                797 commits         █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
 🌆 Daytime                1122 commits        ███████░░░░░░░░░░░░░░░░░░   26.06 % 
-🌃 Evening                2050 commits        ████████████░░░░░░░░░░░░░   47.62 % 
+🌃 Evening                2051 commits        ████████████░░░░░░░░░░░░░   47.63 % 
 🌙 Night                  336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
 ```
 
@@ -49,53 +49,52 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Python                   3 hrs 5 mins        ███████████████████████░░   92.26 % 
-TypeScript               6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-Text                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Markdown                 1 hr 41 mins        ████████████████████░░░░░   80.47 % 
+YAML                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 28 mins       ██████████████████░░░░░░░   73.50 % 
-Claude Code              53 mins             ███████░░░░░░░░░░░░░░░░░░   26.50 % 
+Claude Code              1 hr 31 mins        ██████████████████░░░░░░░   72.55 % 
+VS Code                  34 mins             ███████░░░░░░░░░░░░░░░░░░   27.45 % 
 
 🐱‍💻 Projects: 
-Altri-assessment         3 hrs 21 mins       █████████████████████████   100.00 % 
+voice-agent              2 hrs 5 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    3 hrs 21 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 37 mins (48.49%)
+⏱ AI Coding Time: 1 hr 41 mins (80.5%)
 
-✍️ 19 lines written by AI, 6 lines written by hand (76.0% AI-written)
+✍️ 544 lines written by AI, 27 lines written by hand (95.27% AI-written)
 
-🔤 131,284 Input Tokens, 60,052 Output Tokens
+🔤 274,602 Input Tokens, 62,772 Output Tokens
 
-💵 $2.71 Estimated AI Cost This Week
+💵 $3.30 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 16 AI Prompts
+🧠 1 AI Sessions, 22 AI Prompts
 
-Opus                     19 lines            █████████████████████████   100.00 % 
+Opus                     585 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 76.0% of written lines came from AI
-📝 Concise Prompter — average 122 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 40.62% of changed lines were hand-edited
+🤖 AI-Driven — 95.27% of written lines came from AI
+📝 Concise Prompter — average 173 characters per prompt
+🔁 Iterative Prompter — average 22 prompts per session
+🚀 High AI Trust — 4.41% of changed lines were hand-edited
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in TypeScript** 
 
 ```text
-JavaScript               15 repos            ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
-TypeScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
-Jupyter Notebook         7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-Python                   5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
-Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+TypeScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   23.33 % 
+JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   23.33 % 
+Jupyter Notebook         7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+Python                   5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
 ```
 
 
