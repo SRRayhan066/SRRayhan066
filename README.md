@@ -49,42 +49,22 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Markdown                 1 hr 41 mins        ████████████████████░░░░░   80.47 % 
-YAML                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-Bash                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              1 hr 31 mins        ██████████████████░░░░░░░   72.55 % 
-VS Code                  34 mins             ███████░░░░░░░░░░░░░░░░░░   27.45 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-voice-agent              2 hrs 5 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    2 hrs 5 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 41 mins (80.5%)
-
-✍️ 544 lines written by AI, 27 lines written by hand (95.27% AI-written)
-
-🔤 274,602 Input Tokens, 62,772 Output Tokens
-
-💵 $3.30 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 22 AI Prompts
-
-Opus                     585 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 95.27% of written lines came from AI
-📝 Concise Prompter — average 173 characters per prompt
-🔁 Iterative Prompter — average 22 prompts per session
-🚀 High AI Trust — 4.41% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
