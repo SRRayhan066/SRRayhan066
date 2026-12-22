@@ -27,19 +27,19 @@ const SRRayhan = {
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-161%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-162%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-68%20hrs%2043%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-69%20hrs%2057%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.27%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                797 commits         █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-🌆 Daytime                1122 commits        ███████░░░░░░░░░░░░░░░░░░   26.06 % 
-🌃 Evening                2051 commits        ████████████░░░░░░░░░░░░░   47.63 % 
-🌙 Night                  336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+🌞 Morning                857 commits         █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
+🌆 Daytime                1143 commits        ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
+🌃 Evening                2087 commits        ████████████░░░░░░░░░░░░░   47.19 % 
+🌙 Night                  336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
 ```
 
 
@@ -49,32 +49,53 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 48 mins             ██████████████░░░░░░░░░░░   56.04 % 
+TypeScript               29 mins             ████████░░░░░░░░░░░░░░░░░   33.92 % 
+Bash                     6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Prisma                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              1 hr 7 mins         ███████████████████░░░░░░   77.72 % 
+VS Code                  19 mins             ██████░░░░░░░░░░░░░░░░░░░   22.28 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Lead-management-System   1 hr 26 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    1 hr 26 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 hr 13 mins (85.22%)
+
+✍️ 1,879 lines written by AI, 3 lines written by hand (99.84% AI-written)
+
+🔤 128,920 Input Tokens, 79,094 Output Tokens
+
+💵 $3.41 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 6 AI Prompts
+
+Opus                     1,880 lines         █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.84% of written lines came from AI
+📝 Concise Prompter — average 72 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.16% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   23.33 % 
-JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   23.33 % 
-Jupyter Notebook         7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Python                   5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+TypeScript               15 repos            ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
+JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   22.58 % 
+Jupyter Notebook         7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+Python                   5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 ```
 
 
