@@ -49,43 +49,22 @@ const SRRayhan = {
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-TypeScript               12 mins             ████████████░░░░░░░░░░░░░   46.04 % 
-Markdown                 10 mins             ██████████░░░░░░░░░░░░░░░   38.52 % 
-JavaScript               1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
-Other                    1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
-Bash                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              15 mins             ██████████████░░░░░░░░░░░   58.00 % 
-VS Code                  11 mins             ██████████░░░░░░░░░░░░░░░   42.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-Lead-management-System   27 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    27 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (92.1%)
-
-✍️ 2,803 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 276,144 Input Tokens, 90,627 Output Tokens
-
-💵 $5.95 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 3 AI Prompts
-
-Opus                     2,803 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 136 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
